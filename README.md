@@ -17,6 +17,7 @@ I build backend services and integrations in **Go**. At Hospeda, I worked on API
 - **Backend:** Go (Golang), REST APIs, GraphQL with AWS AppSync, PostgreSQL and DynamoDB
 - **AWS and messaging:** Lambda, API Gateway, SQS, SNS and S3
 - **Delivery:** Docker, CI/CD with Azure DevOps, AWS SAM and CloudFormation
+- **Additional technologies:** Node.js, Python and TypeScript
 
 I also worked with **Ruby on Rails and MySQL** during my traineeship at Roseland Information. I speak Portuguese and advanced English.
 
@@ -32,6 +33,6 @@ I also worked with **Ruby on Rails and MySQL** during my traineeship at Roseland
 
 ## Em português
 
-Sou desenvolvedora backend com foco em **Go, APIs REST e AWS**. Na Hospeda, trabalhei em serviços para reservas, logs transacionais e relatórios. Tenho experiência com PostgreSQL, DynamoDB, mensageria com SQS e SNS, testes em Go e pipelines no Azure DevOps.
+Sou desenvolvedora backend com foco em **Go, APIs REST e AWS**. Na Hospeda, trabalhei em serviços para reservas, logs transacionais e relatórios. Tenho experiência com PostgreSQL, DynamoDB, mensageria com SQS e SNS, testes em Go e pipelines no Azure DevOps. Também tenho familiaridade com Node.js, Python e TypeScript.
 
 Busco oportunidades remotas em **Backend, Cloud e DevOps**, no Brasil e no exterior. Para conversar sobre uma vaga, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/dayane-fernandes-a97225337/) ou por [e-mail](mailto:dayanef652@gmail.com).
